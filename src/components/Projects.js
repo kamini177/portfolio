@@ -13,7 +13,7 @@ const Projects = () => (
       <div className="project-card">
         <h3>Project 2</h3>
         <p>A Node.js API with authentication and MongoDB.</p>
-        <a href="http://localhost:3002/kamini177/portfolio.github%20portfolio" target="_blank" rel="noopener noreferrer">View Project</a>
+        <a href="https://github.com/kamini177/portfolio.git" target="_blank" rel="noopener noreferrer">View Project</a>
       </div>
 
       <div className="project-card">
@@ -27,3 +27,4 @@ const Projects = () => (
 );
 
 export default Projects;
+
